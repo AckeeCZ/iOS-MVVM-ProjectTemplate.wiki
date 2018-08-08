@@ -3,12 +3,16 @@ We usually need to use different settings and parameters for different environme
 ## Schemes
 **Scheme == Environment**
 
+[[https://github.com/AckeeCZ/iOS-MVVM-ProjectTemplate/blob/images/img/schemes.png|alt=schemes]]
+
 You can see 3 schemes in Xcode project. There is special scheme for each environment. We usually use these 3 environments:
 1. Development - for development 💡
 2. Stage - for testing, QA, presentations for our customers
 3. Production - for AppStore
 
 Each scheme contains short pre-build action with 2 commands. At first environment info is written to hidden file which is then used in build phases. Thats because you have no info about running scheme (and scheme == environment) in build phase, so we pass it through a file. Second action is generation of plist preprocess header. This must be done in scheme pre-action to have header available before build starts. Otherwise build would fail.
+
+[[https://github.com/AckeeCZ/iOS-MVVM-ProjectTemplate/blob/images/img/pre-action.png|alt=pre-action]]
 
 ## Build configurations
 Each environment can be built with 3 different build configurations:
@@ -25,3 +29,13 @@ It is tied with code signing settings and it also allows you to install eg. debu
 
 ## Build phases
 There are 3 build phases connected with environment switching.
+
+#### Environment switch
+Folder `Environment` contains folders for all environments. This script copies all files from selected environment's folder to folder named `Current`, where files from `Current` are linked/bundled to project.
+
+Our template contains only one file now - `environment.plist`, but you can add more of course.
+
+#### Generate environment file
+File `environment.plist` mentioned above is the place for your base URL, tokens etc. In this build phase swift enums are automatically generated from this file so all environment variables are accessible in your codebase as enum cases (see file `Environment.swift`).
+
+#### Select GoogleService-Info.plist
