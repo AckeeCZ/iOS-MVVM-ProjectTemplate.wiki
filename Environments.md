@@ -1,3 +1,5 @@
+We usually need to use different settings and parameters for different environments. For example API URLs, tokens and keys for 3rd party services, plists for Firebase etc. Our template contains complex set of tools to easily resolve this common issue.
+
 ## Schemes
 **Scheme == Environment**
 
@@ -20,3 +22,6 @@ Besides different build settings like optimization level, bitcode etc. there is 
 3. AppStore - com.company.appName
 
 It is tied with code signing settings and it also allows you to install eg. debug and appstore versions on one device.
+
+## Build phases
+There are 3 build phases connected with environment switching.
