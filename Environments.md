@@ -6,9 +6,9 @@ We usually need to use different settings and parameters for different environme
 [[https://github.com/AckeeCZ/iOS-MVVM-ProjectTemplate/blob/images/img/schemes.png|alt=schemes]]
 
 You can see 3 schemes in Xcode project. There is special scheme for each environment. We usually use these 3 environments:
-1. Development - for development 💡
-2. Stage - for testing, QA, presentations for our customers
-3. Production - for AppStore
+1. Development - _for development 💡_
+2. Stage - _for testing, QA, presentations for our customers_
+3. Production - _for AppStore_
 
 Each scheme contains short pre-build action with 2 commands. At first environment info is written to hidden file which is then used in build phases. Thats because you have no info about running scheme (and scheme == environment) in build phase, so we pass it through a file. Second action is generation of plist preprocess header. This must be done in scheme pre-action to have header available before build starts. Otherwise build would fail.
 
@@ -16,14 +16,14 @@ Each scheme contains short pre-build action with 2 commands. At first environmen
 
 ## Build configurations
 Each environment can be built with 3 different build configurations:
-1. Debug - for running on dev's device
-2. AdHoc - builds for QA
+1. Debug - _for running on dev's device_
+2. AdHoc - _builds for QA_
 3. AppStore
 
 Besides different build settings like optimization level, bitcode etc. there is different bundle ID for each configuration. We usually use this pattern:
-1. Debug - cz.ackee.appName.dev
-2. AdHoc - cz.ackee.appName.beta
-3. AppStore - com.company.appName
+1. Debug - `cz.ackee.appName.dev`
+2. AdHoc - `cz.ackee.appName.beta`
+3. AppStore - `com.company.appName`
 
 It is tied with code signing settings and it also allows you to install eg. debug and appstore versions on one device.
 
