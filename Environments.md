@@ -6,7 +6,7 @@ You can see 3 schemes in Xcode project. There is special scheme for each environ
 2. Stage - for testing, QA, presentations for our customers
 3. Production - for AppStore
 
-Each scheme contains short pre-build action with 2 commands. At first environment info is written to hidden file which is then used in build phases. Thats because you have no info about running scheme (and scheme == environment) in build phase, so we pass it through a file. Second action is generation of plist preprocess header. This must be done in scheme pre-action to have header available before build starts. Otherwise it would fail.
+Each scheme contains short pre-build action with 2 commands. At first environment info is written to hidden file which is then used in build phases. Thats because you have no info about running scheme (and scheme == environment) in build phase, so we pass it through a file. Second action is generation of plist preprocess header. This must be done in scheme pre-action to have header available before build starts. Otherwise build would fail.
 
 ## Build configurations
 Each environment can be built with 3 different build configurations:
