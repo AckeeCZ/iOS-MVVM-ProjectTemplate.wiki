@@ -33,9 +33,14 @@ There are 3 build phases connected with environment switching.
 #### Environment switch
 Folder `Environment` contains folders for all environments. This script copies all files from selected environment's folder to folder named `Current`, where files from `Current` are linked/bundled to project.
 
-Our template contains only one file now - `environment.plist`, but you can add more of course.
+Our template contains only one file now - `environment.plist` and folder with Google plists, but you can add more of course.
 
 #### Generate environment file
 File `environment.plist` mentioned above is the place for your base URL, tokens etc. In this build phase swift enums are automatically generated from this file so all environment variables are accessible in your codebase as enum cases (see file `Environment.swift`).
 
 #### Select GoogleService-Info.plist
+We (and lot of other developers) use Firebase in our apps and as you know, Firebase is configured via downloaded plist file. This file is unique for each bundle ID so we need 3 different plists.
+
+But when you need to use eg. Firebase realtime database in different environments you need more then one firebase project.
+
+That's why we have `GoogleService` folder with 3 plists in each environment folder. This folder is copied within environment switching phase. In this phase the right file is selected according to build configuration. It's just copied to `GoogleService-Info.plist`.
