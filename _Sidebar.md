@@ -4,5 +4,5 @@
 * [[AppDelegates]]
 * [[Extensions]]
 * [[FlowCoordinators]]
-* [[Assets & localization]]
+* [[Assets and localization]]
 * [[Dependency injection]]
