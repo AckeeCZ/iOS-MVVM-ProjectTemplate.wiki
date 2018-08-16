@@ -14,6 +14,8 @@ Then you can handle images this way
 imageView.image = Asset.icon.image
 ```
 
+All assets are generated to `Model/Generated/Assets.swift`
+
 ### Localization
 We use a few tricks to localize our apps but under the hood it's just good old `Localizable.strings` 😌
 
@@ -27,6 +29,8 @@ we use
 ```swift
 titleLabel.text = L10n.OrderList.title
 ```
+
+All localization enums are generated to `Model/Generated/LocalizedStrings.swift`
 
 #### Pluralization
 I guess you know Apple's crazy [Stringsdict](https://developer.apple.com/library/archive/documentation/MacOSX/Conceptual/BPInternational/StringsdictFileFormat/StringsdictFileFormat.html) file format right? There is better way to handle plurals in your apps 💡 See [Smartling.i18n](https://github.com/Smartling/ios-i18n) which can handle plurals without your mind blowed 🤯
