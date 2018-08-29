@@ -9,3 +9,6 @@ Another great thing in our `BaseViewController` is init and deinit logging. You 
 New view controllers are created from VC+VM file template which can be found i our [templates repo](https://github.com/AckeeCZ/ios-templates). It generates all required boilerplate code like `flowDelegate` definition, `init(viewModel: ExampleViewModeling)` or `setupBindings()` method.
 
 Our codestyle is indicated in `ExampleViewController.swift`. We define whole UI hierarchy in `loadView()` (we never ever use storyboards 😬). In `viewDidLoad()` we assign delegates (eg. UITableViewDelegate), add actions to buttons and last but not least call `setupBindings()` which is the method where UI elements are wired up to viewModel properties.
+
+***
+Continue to [[ViewModels]] ➡️
