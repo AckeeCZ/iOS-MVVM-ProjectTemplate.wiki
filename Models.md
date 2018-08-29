@@ -29,4 +29,6 @@ protocol UserManaging {
 ```
 All services/managers are "hidden" behind the protocol to be easily mockable in tests. That's the place where you define public interface of the object.
 
+Then follows `UserManager` implementation which is individual for different use cases.
+
 ### API
