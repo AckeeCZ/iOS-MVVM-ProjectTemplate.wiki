@@ -34,3 +34,6 @@ titleLabel.text = L10n.OrderList.title
 
 #### Pluralization
 I guess you know Apple's crazy [Stringsdict](https://developer.apple.com/library/archive/documentation/MacOSX/Conceptual/BPInternational/StringsdictFileFormat/StringsdictFileFormat.html) file format right? There is better way to handle plurals in your apps 💡 See [Smartling.i18n](https://github.com/Smartling/ios-i18n) which can handle plurals without your mind blowed 🤯
+
+***
+Continue to [[Dependency injection]] ➡️
