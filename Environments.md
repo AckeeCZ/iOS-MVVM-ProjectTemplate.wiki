@@ -44,3 +44,6 @@ We (and lot of other developers) use Firebase in our apps and as you know, Fireb
 But when you need to use eg. Firebase realtime database in different environments you need more then one firebase project.
 
 That's why we have `GoogleService` folder with 3 plists in each environment folder. This folder is copied within environment switching phase. In this phase the right file is selected according to build configuration. It's just copied to `GoogleService-Info.plist`.
+
+***
+Continue to [[AppDelegates]] ➡️
