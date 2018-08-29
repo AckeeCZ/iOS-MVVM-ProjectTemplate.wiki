@@ -45,3 +45,6 @@ titleLabel.textColor = UIColor.theme.ackeeBlue
 
 nextButton.theme.makeRoundedBlue()
 ```
+
+***
+Continue to [[Tests]] ➡️
