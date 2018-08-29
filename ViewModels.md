@@ -8,7 +8,7 @@ We are trying to move logic from VC to VM as much as possible, so there should b
 ```swift
 imageView.reactive.image <~ viewModel.photo
 ```
-and this is what you should avoid and move to VM.
+and this is what you should avoid and move it to VM.
 ```swift
 imageView.reactive.image <~ viewModel.photoURLString
             .filterMap { URL(string: $0) }
