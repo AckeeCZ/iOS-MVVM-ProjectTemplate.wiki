@@ -1,5 +1,6 @@
 [[Home]]
 * [[Dependency management]]
+  * [[Used dependencies]]
 * [[Environments]]
 * [[AppDelegates]]
 * [[Extensions]]
@@ -11,3 +12,4 @@
   * [[ViewControllers]]
   * [[ViewModels]]
 * [[Theme]]
+* [[Tests]]
