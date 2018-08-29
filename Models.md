@@ -51,4 +51,4 @@ In fact this is just little different JSONAPIService. It extends JSONAPIService 
 It has JSONAPIService as dependency (or AuthenticatedJSONAPIService when you need requests to be authorized). Thats the place where you define request URL, parameters, deserialize response etc.
 
 ***
-Continue to [[ViewModels]] ➡️
+Continue to [[ViewControllers]] ➡️
