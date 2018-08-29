@@ -5,3 +5,6 @@ We realized both have some pros and cons and each one is good for different case
 Basically we prefer to use Carthage but some frameworks and libraries don't support it so we don't fight with that much and we just link it via CocoaPods, because why not..? 😊
 
 We also need to ensure that all team members will use the right version of tools like SwiftGen or Swiftlint on the project, so we use CocoaPods to achieve this. That's why you see pods which are not linked to app binary in our Podfile.
+
+***
+Continue to [[Used dependencies]] ➡️
