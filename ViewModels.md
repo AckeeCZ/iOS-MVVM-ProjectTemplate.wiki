@@ -15,3 +15,6 @@ imageView.reactive.image <~ viewModel.photoURLString
             .filterMap { try? Data(contentsOf: $0) }
             .map { UIImage(data: $0) }
 ```
+
+***
+Continue to [[Theme]] ➡️
