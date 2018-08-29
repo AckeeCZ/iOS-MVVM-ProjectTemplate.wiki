@@ -12,3 +12,6 @@ Ian MacCallum - [Coordinators, Routers, and Back Buttons](https://hackernoon.com
 Thanks to inspiration from articles mentioned above and our own experience we created flow coordinators system that optimally fits our needs.
 
 We prepared base `FlowCoordinator` class, which every new coordinator must be inherited from. This base class is responsible for handling child coordinators and cleanup after flow is stopped. Check the source code for more details, it's part of [ACKategories](https://github.com/AckeeCZ/ACKategories), so we can manage it easily.
+
+***
+Continue to [[Assets and localization]] ➡️
