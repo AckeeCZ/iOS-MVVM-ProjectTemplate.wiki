@@ -5,3 +5,6 @@ These pages are more like an introduction and description of all parts of the te
 
 #### What to NOT expect here?
 If you are looking for practical installation and usage guide see [README.md](https://github.com/AckeeCZ/iOS-MVVM-ProjectTemplate)
+
+#### Content
+Check the sidebar on the right ➡️➡️➡️ or start from the [[Dependency management]] and read on 🤓📖
