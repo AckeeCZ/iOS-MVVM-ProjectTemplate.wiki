@@ -32,3 +32,20 @@ All services/managers are "hidden" behind the protocol to be easily mockable in 
 Then follows `UserManager` implementation which is individual for different use cases.
 
 ### API
+Our API services are based on 4 layers:
+- Network
+- JSONAPIService
+- AuthenticatedJSONAPIService
+- particular API service (eg. ExampleAPIService)
+
+#### Network
+Network layer is responsible just for downloading data from network and passing it to the next layer. We use [Alamofire](https://github.com/Alamofire/Alamofire) for networking but any other framework or NSURLSession could be used.
+
+#### JSONAPIService
+It "only" converts downloaded data to JSON response object. This layer can be replaced with XMLAPIService for example or whatever you need.
+
+#### AuthenticatedJSONAPIService
+In fact this is just little different JSONAPIService. It extends JSONAPIService with authentication handling. When response with code 401 is returned from the server it tries to refresh token and restart original request. So you don't have to bother with handling authentication anymore. See `UnauthorizedHandling.swift` and `AuthHandler.swift` for more details.
+
+#### ExampleAPIService
+It has JSONAPIService as dependency (or AuthenticatedJSONAPIService when you need requests to be authorized). Thats the place where you define request URL, parameters, deserialize response etc.
