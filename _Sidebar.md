@@ -1,4 +1,5 @@
 [[Home]]
+* [[Project structure]]
 * [[Dependency management]]
   * [[Used dependencies]]
 * [[Environments]]
