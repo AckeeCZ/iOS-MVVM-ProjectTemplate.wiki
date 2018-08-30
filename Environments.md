@@ -46,6 +46,17 @@ Our template contains only one file now - `environment.plist` and folder with Go
 
 File `environment.plist` mentioned above is the place for your base URL, tokens etc. In this build phase swift enums are automatically generated from this file so all environment variables are accessible in your codebase as enum cases (see file `Environment.swift`).
 
+The generator script supports almost all value types that plist can hold, but there are some conventions.
+
+Supported types:
+- `Dictionary` - generated as nested `enum`, first letter is capitalized
+- `URL` - string whose key has suffix `URL` and can be converted to `URL`
+- `Bool` - bool or number whose key has prefix `is` and can be converted to `Bool` (plist serialization cannot determine between `true`/`false` and `0`/`1`)
+- `Int`
+- `Double`
+- `Date`
+- `Data`
+
 #### Select GoogleService-Info.plist
 
 We (and a lot of other developers) use Firebase in our apps and as you know, Firebase is configured via downloaded plist file. This file is unique for each bundle ID so we need 3 different plists.
