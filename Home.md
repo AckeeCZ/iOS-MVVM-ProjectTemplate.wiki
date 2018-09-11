@@ -10,4 +10,4 @@ If you are looking for a practical installation and usage guide, see [README.md]
 
 #### Content
 
-Check the sidebar on the right ➡️➡️➡️ or start from the [[Dependency management]] and read on 🤓📖
+Check the sidebar on the right ➡️➡️➡️ or start from the [[Project structure]] and read on 🤓📖
