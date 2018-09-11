@@ -11,3 +11,7 @@ Project version name is defined by top project itself using `ACK_PROJECT_VERSION
 ### Build number
 
 Build number is generated from git as the number of commits in repository. It's generated during scheme pre-build action (more about pre-build actions in [[Environments]]) and it's written to preprocess header which is ignored in git so changing environment doesn't make any changes in the repo.
+
+---
+
+Continue to [[Dependency management]] ➡️
