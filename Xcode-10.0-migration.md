@@ -1,4 +1,3 @@
-# Xcode 10 migration
 - Swift 4.2
 
 ## Code changes
