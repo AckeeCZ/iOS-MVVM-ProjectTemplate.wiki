@@ -13,9 +13,19 @@
 $(ACK_ENVIRONMENT_DIR)/Current/environment.plist
 ```
 
-- add _GoogleService-Info.plist_ as output fil for **Select GoogleService-Info.plist** build phase
+- add _GoogleService-Info.plist_ as output file for **Select GoogleService-Info.plist** build phase
 ```
 ${ACK_ENVIRONMENT_DIR}/Current/GoogleService-Info.plist
+```
+- update **Select GoogleService-Info.plist** script
+```sh
+echo "Selecting GoogleService-Info.plist for configuration ${CONFIGURATION}"
+
+SRC="${ACK_ENVIRONMENT_DIR}/GoogleService/GoogleService-Info-${CONFIGURATION}.plist"
+DST="${SCRIPT_OUTPUT_FILE_0}"
+
+cp "$SRC" "$DST"
+
 ```
 
 - add _environment.plist_ as input file for **Generate environment file** build phase 
