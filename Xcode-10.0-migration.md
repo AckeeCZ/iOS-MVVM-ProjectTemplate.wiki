@@ -47,7 +47,7 @@ ${PROJECT_DIR}/${TARGET_NAME}/Resources/Images.xcassets
 ```
 **IMPORTANT: Keep the order as is**
 
-- add _LocalizedStrings.swift_ and _Assets.swift_ as output files for ** SwiftGen** build phase
+- add _LocalizedStrings.swift_ and _Assets.swift_ as output files for **SwiftGen** build phase
 ```
 ${PROJECT_DIR}/${TARGET_NAME}/Model/Generated/LocalizedStrings.swift
 ${PROJECT_DIR}/${TARGET_NAME}/Model/Generated/Assets.swift
