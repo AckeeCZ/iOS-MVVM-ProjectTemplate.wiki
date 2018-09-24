@@ -13,6 +13,26 @@
 $(ACK_ENVIRONMENT_DIR)/Current/environment.plist
 ```
 
+- update **Environment switch** build phase script
+```
+CURRENT_ENV_FILE="${ACK_ENVIRONMENT_DIR}/.current"
+ENVIRONMENT=`cat ${CURRENT_ENV_FILE} || echo "Development"`
+SELECTED_ENV_DIR="${ACK_ENVIRONMENT_DIR}/${ENVIRONMENT}"
+CURRENT_ENV_DIR="${ACK_ENVIRONMENT_DIR}/Current"
+
+rm -r "${CURRENT_ENV_DIR}" 2>/dev/null || true
+cp -r "${SELECTED_ENV_DIR}" "${CURRENT_ENV_DIR}"
+touch "${INFOPLIST_FILE}"
+touch "$CURRENT_ENV_DIR"
+```
+
+- update **Generate environment file** build phase script
+```
+touch "${SCRIPT_INPUT_FILE_0}"
+"${PROJECT_DIR}/Tools/EnvironmentGenerator.swift"
+touch "${SCRIPT_OUTPUT_FILE_0}"
+```
+
 - add _GoogleService-Info.plist_ as output file for **Select GoogleService-Info.plist** build phase
 ```
 ${ACK_ENVIRONMENT_DIR}/Current/GoogleService-Info.plist
@@ -25,7 +45,7 @@ SRC="${ACK_ENVIRONMENT_DIR}/GoogleService/GoogleService-Info-${CONFIGURATION}.pl
 DST="${SCRIPT_OUTPUT_FILE_0}"
 
 cp "$SRC" "$DST"
-
+touch "$DST"
 ```
 
 - add _environment.plist_ as input file for **Generate environment file** build phase 
