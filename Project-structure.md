@@ -14,4 +14,4 @@ Build number is generated from git as the number of commits in repository. It's 
 
 ---
 
-Continue to [[Dependency management]] ➡️
+Continue to [[Tuist]] ➡️

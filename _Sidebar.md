@@ -1,5 +1,7 @@
 [[Home]]
-* [[Project structure]]
+* **Project**
+  * [[Project structure]]
+  * [[Tuist]]
 * [[Dependency management]]
   * [[Used dependencies]]
 * [[Environments]]
