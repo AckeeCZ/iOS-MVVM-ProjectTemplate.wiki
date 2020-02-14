@@ -21,14 +21,18 @@ Each scheme contains a short pre-build action with 2 commands. At first environm
 Each environment can be built with 3 different build configurations:
 
 1. Debug - _for running on dev's device_
-2. AdHoc - _builds for QA_
-3. AppStore
+2. Beta-Developemt - _builds for QA with development API_
+3. Beta-Stage - _builds for QA with stage API_
+4. Beta-Production - _builds for QA with production API_
+5. Release
 
 Besides different build settings like optimization level, bitcode etc. there is a different bundle ID for each configuration. We usually use this pattern:
 
-1. Debug - `cz.ackee.appName.dev`
-2. AdHoc - `cz.ackee.appName.beta`
-3. AppStore - `com.company.appName`
+1. Debug - `cz.ackee.appName.debug`
+2. Beta-Development - `cz.ackee.appName.development.beta`
+3. Beta-Stage - `cz.ackee.appName.stage.beta`
+4. Beta-Production - `cz.ackee.appName.production.beta`
+5. Release - `com.company.appName`
 
 It is tied with code signing settings and it also allows you to install eg. debug and appstore versions on one device.
 
