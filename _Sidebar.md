@@ -5,7 +5,6 @@
 * [[Dependency management]]
   * [[Used dependencies]]
 * [[Environments]]
-* [[AppDelegates]]
 * [[Extensions]]
 * [[Flow Coordinators]]
 * [[Assets and localization]]
