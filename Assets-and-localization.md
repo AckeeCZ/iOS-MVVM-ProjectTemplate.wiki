@@ -1,9 +1,8 @@
-If you look into our `Podfile` you can see a few pods which are not classic iOS pods as you may know them. Let's look at these 3 pods.
+If you look into our `Podfile` you can see a few pods which are not classic iOS pods as you may know them. Let's look at these 2 pods.
 
 ```ruby
 pod 'ACKLocalization'
 pod 'SwiftGen'
-pod 'Smartling.i18n'
 ```
 
 ### Assets
@@ -36,11 +35,17 @@ we use
 titleLabel.text = L10n.OrderList.title
 ```
 
+#### Authentication
+
+As requests to Google Sheets API require authentication (API key or service account) we cannot provide that so the [service account](https://github.com/AckeeCZ/iOS-MVVM-ProjectTemplate/blob/master/Localization/LocalizationServiceAccount.json) we provide is just dummy, so we have some.
+
+Because of that all calls to linked example spreadsheet will fail. To fix that you need to [provide you own API key or service account](https://github.com/AckeeCZ/ACKLocalization#usage).
+
 > All localization enums are generated to `Model/Generated/LocalizedStrings.swift`
 
 #### Pluralization
 
-I guess you know Apple's crazy [Stringsdict](https://developer.apple.com/library/archive/documentation/MacOSX/Conceptual/BPInternational/StringsdictFileFormat/StringsdictFileFormat.html) file format right? There is a better way to handle plurals in your apps 💡 See [Smartling.i18n](https://github.com/Smartling/ios-i18n) which can handle plurals without your mind blowed 🤯
+ACKLocalization generates [Stringsdicts](https://developer.apple.com/library/archive/documentation/MacOSX/Conceptual/BPInternational/StringsdictFileFormat/StringsdictFileFormat.html)  and [using it is supereasy](https://github.com/AckeeCZ/ACKLocalization#plural-keys).
 
 ---
 
