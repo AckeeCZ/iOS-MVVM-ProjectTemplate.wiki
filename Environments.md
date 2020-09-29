@@ -71,4 +71,4 @@ That's why we have `GoogleService` folder with 3 plists in each environment fold
 
 ---
 
-Continue to [[AppDelegates]] ➡️
+Continue to [[Extensions]] ➡️
