@@ -37,9 +37,7 @@ titleLabel.text = L10n.OrderList.title
 
 #### Authentication
 
-As requests to Google Sheets API require authentication (API key or service account) we cannot provide that so the [service account](https://github.com/AckeeCZ/iOS-MVVM-ProjectTemplate/blob/master/Localization/LocalizationServiceAccount.json) we provide is just dummy, so we have some.
-
-Because of that all calls to linked example spreadsheet will fail. To fix that you need to [provide you own API key or service account](https://github.com/AckeeCZ/ACKLocalization#usage).
+We cannot provide working service account for you, but authentication is required by Google Sheets API, that means that all calls to [ACKLocalization](https://github.com/AckeeCZ/ACKLocalization) will fail. To make it work, you need to provide your [own service account or API key](https://github.com/AckeeCZ/ACKLocalization#usage).
 
 > All localization enums are generated to `Model/Generated/LocalizedStrings.swift`
 
